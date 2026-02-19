@@ -1,0 +1,28 @@
+{
+  "dem_path": "balkumari_crop.tif",
+  "date": "2025-10-10",
+  "timezone": "Asia/Kathmandu",
+
+  "output_dir": "outputs",
+
+  "force_reproject_to_utm": true,
+  "utm_epsg": null,
+
+  "rain_point_lat": null,
+  "rain_point_lon": null,
+
+  "solver": {
+    "manning_n": 0.05,
+    "infiltration_capacity_mm_hr": 2.0,
+    "cfl": 0.2,
+    "hmin": 0.0001,
+    "dt_min": 0.05,
+    "dt_max": 2.0,
+    "max_velocity": 20.0
+  },
+
+  "write_hourly_tifs": true,
+  "write_png_frames": true,
+  "animation_fps": 4,
+  "water_color_scale_max_m": null
+}
